@@ -1,0 +1,19 @@
+# Local database and uploaded chunks: they contain whatever was on screen
+data/
+
+# Installed dependencies and local IDE caches
+node_modules/
+.idea/caches/
+
+# Local environment settings and secrets
+.env
+.env.*
+!.env.example
+
+# Runtime and tooling output
+*.log
+npm-debug.log*
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db

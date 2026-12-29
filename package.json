@@ -1,0 +1,13 @@
+{
+  "name": "orbit-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Orbit session upload and read API (proof of concept, local only)",
+  "main": "src/main.js",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test \"test/*.test.js\"",
+    "roundtrip": "node scripts/roundtrip.js"
+  }
+}
